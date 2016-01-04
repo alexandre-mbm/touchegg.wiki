@@ -4,15 +4,13 @@ In this page you can find a full list of the actions supported by Touchégg.
 
 In addition you can see how to configure it editing the configuration file:
 
-`
+```
 ~/.config/touchegg/touchegg.conf
-`
-
-
+```
 
 ### List of actions ###
 
-*NAME* | *SETTINGS* | *DESCRIPTION*
+NAME | SETTINGS | DESCRIPTION
 -------|------------|--------------
 MOUSE_CLICK | BUTTON=1..9 | Emulates the mouse. The BUTTON setting means:<br> 1 – Left button click <br> 2 – Middle button click <br> 3 – Right button click <br> 8 – Go backward<br> 9 – Go forward
 DRAG_AND_DROP | BUTTON=1..3 | Allow to make a drag&drop with any mouse button. The configuration is similar to the MOUSE_CLICK settings
