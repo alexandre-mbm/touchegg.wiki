@@ -1,16 +1,15 @@
-= Introduction =
+### Introduction
 
 In this page you can find the full list of the supported gestures by Touchégg
 and their name in the configuration file:
 
-`
+```
 ~/.config/touchegg/touchegg.conf
-`
-
+```
 
 ### List of gestures ###
 
-*NAME* | *DESCRIPTION* 
+NAME | DESCRIPTION 
 -------|----------------
 Tap | Is similar to make a click over the trackpad/touchscreen with 1 to 5 fingers.<br>Name in the configuration file: TAP<br>Lets directions: No
 Drag | Drag 1 to 5 fingers over the trackpad/touchscreen.<br>Name in the configuration file: DRAG<br>Lets directions: Yes, up/down/left/right
