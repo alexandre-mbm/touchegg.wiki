@@ -1,10 +1,7 @@
 ### Videos ###
 
-Touchégg v0.1:
-http://www.youtube.com/watch?v=_jRiEFA7ExY
-
-Touchégg v0.2:
-http://www.youtube.com/watch?v=1Ek4QaFQ1qo
+- Touchégg v0.1: [Touchégg in Ubuntu 10.10 with Apple Magic Trackpad](http://www.youtube.com/watch?v=_jRiEFA7ExY)
+- Touchégg v0.2: [Multi-touch gestures in Linux with Touchégg](http://www.youtube.com/watch?v=1Ek4QaFQ1qo)
 
 ### Images ###
 
